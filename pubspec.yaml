@@ -1,0 +1,60 @@
+name: health_guard_water_supply
+description: "Health Guard Water Supply Management App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+
+  # PDF & Printing
+  pdf: ^3.11.3
+  printing: ^5.14.2
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  shared_preferences: ^2.5.3
+  fluttertoast: ^9.1.0
+
+  # Reports
+  excel: ^4.0.6
+
+  # Storage & Files
+  path_provider: ^2.1.5
+  file_picker: ^11.0.2
+  open_filex: ^4.7.0
+
+  # Connectivity
+  connectivity_plus: ^6.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/

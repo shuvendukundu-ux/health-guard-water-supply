@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "759861081241",
+    "project_id": "health-guard-water-supply",
+    "storage_bucket": "health-guard-water-supply.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759861081241:android:4fae196b5edad16eedf408",
+        "android_client_info": {
+          "package_name": "com.example.health_guard_water_supply"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDns9DDNJPqWxzz_ZgmegYUbysAe1_N7uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
